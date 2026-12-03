@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](requirements.txt)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.18624-b31b1b.svg)](https://arxiv.org/abs/2611.18624)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/SKill_Transfer_preprint.pdf)
 
 Code for *Skill Transfer: Adapting Agent Skills from Strong to Weak Agents*.
@@ -19,7 +20,7 @@ the steps the weak agent is missing, and patches the skill. Two LLM agents do
 the work: a **Diagnoser** (writes a gap report) and a **Patcher** (applies it).
 Across three benchmarks and two model families this raises weak-agent pass
 rate by 4.7–23.0pp over the unmodified skill — see the
-[paper](paper/SKill_Transfer_preprint.pdf) for full results.
+[paper](https://arxiv.org/abs/2611.18624) for full results.
 
 ---
 
@@ -257,7 +258,7 @@ export OFFICEQA_DIR=/path/to/officeqa
 @article{skilltransfer2026,
   title   = {Skill Transfer: Adapting Agent Skills from Strong to Weak Agents},
   author  = {Lan, Yifan and Wang, Hanyu and Lin, Lu and Chen, Jinghui},
+  journal = {arXiv preprint arXiv:2611.18624},
   year    = {2026},
-  note    = {Preprint},
 }
 ```
