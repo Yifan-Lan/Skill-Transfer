@@ -254,11 +254,16 @@ export OFFICEQA_DIR=/path/to/officeqa
 
 ## Citation
 
+If you find this work useful, please cite:
+
 ```bibtex
-@article{skilltransfer2026,
-  title   = {Skill Transfer: Adapting Agent Skills from Strong to Weak Agents},
-  author  = {Lan, Yifan and Wang, Hanyu and Lin, Lu and Chen, Jinghui},
-  journal = {arXiv preprint arXiv:2611.18624},
-  year    = {2026},
+@misc{lan2026skilltransfer,
+  title         = {Skill Transfer: Adapting Agent Skills from Strong to Weak Agents},
+  author        = {Yifan Lan and Hanyu Wang and Lu Lin and Jinghui Chen},
+  year          = {2026},
+  eprint        = {2611.18624},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2611.18624},
 }
 ```
